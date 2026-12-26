@@ -2,7 +2,6 @@
 __pycache__/
 *.py[cod]
 data/
-reports/
 Open-Eyes/
 Close-Eyes/
 .env
